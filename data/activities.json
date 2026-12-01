@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T13:26:43+00:00",
+ "updated_at": "2026-12-01T22:41:46+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -98,6 +98,13 @@
    "start_local": "2026-11-29T11:02:13",
    "distance_m": 14209,
    "moving_time_s": 4882
+  },
+  {
+   "id": "i216995818",
+   "name": "Schwelle 2 × 3 km",
+   "start_local": "2026-12-01T16:21:27",
+   "distance_m": 10620,
+   "moving_time_s": 3342
   }
  ]
 }
