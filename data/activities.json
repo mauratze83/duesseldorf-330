@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T13:24:09+00:00",
+ "updated_at": "2026-12-09T04:20:08+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -119,6 +119,13 @@
    "start_local": "2026-12-05T09:46:38",
    "distance_m": 19008,
    "moving_time_s": 6554
+  },
+  {
+   "id": "i219996654",
+   "name": "Intervalle 5 × 1 km",
+   "start_local": "2026-12-08T16:31:18",
+   "distance_m": 10309,
+   "moving_time_s": 3192
   }
  ]
 }
