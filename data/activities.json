@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T19:44:31+00:00",
+ "updated_at": "2026-12-17T01:07:46+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -133,6 +133,13 @@
    "start_local": "2026-12-10T16:08:53",
    "distance_m": 11768,
    "moving_time_s": 3991
+  },
+  {
+   "id": "i223569548",
+   "name": "Easy wieder reinkommen",
+   "start_local": "2026-12-16T16:13:13",
+   "distance_m": 7505,
+   "moving_time_s": 2506
   }
  ]
 }
