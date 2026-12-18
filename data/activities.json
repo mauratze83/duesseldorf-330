@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T01:07:46+00:00",
+ "updated_at": "2026-12-18T23:08:06+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -140,6 +140,13 @@
    "start_local": "2026-12-16T16:13:13",
    "distance_m": 7505,
    "moving_time_s": 2506
+  },
+  {
+   "id": "i224500376",
+   "name": "Marathontempo 4 km",
+   "start_local": "2026-12-18T15:30:24",
+   "distance_m": 10271,
+   "moving_time_s": 3286
   }
  ]
 }
