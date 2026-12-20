@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:08:06+00:00",
+ "updated_at": "2026-12-20T22:53:19+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -147,6 +147,13 @@
    "start_local": "2026-12-18T15:30:24",
    "distance_m": 10271,
    "moving_time_s": 3286
+  },
+  {
+   "id": "i225271069",
+   "name": "Long mit Hindernissen",
+   "start_local": "2026-12-20T10:07:26",
+   "distance_m": 22018,
+   "moving_time_s": 7588
   }
  ]
 }
