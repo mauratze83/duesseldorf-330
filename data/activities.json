@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T23:58:07+00:00",
+ "updated_at": "2026-12-24T11:32:16+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -161,6 +161,13 @@
    "start_local": "2026-12-22T13:40:35",
    "distance_m": 7520,
    "moving_time_s": 2155
+  },
+  {
+   "id": "i227244847",
+   "name": "Locker + Steigerungen",
+   "start_local": "2026-12-24T11:30:48",
+   "distance_m": 9603,
+   "moving_time_s": 3177
   }
  ]
 }
