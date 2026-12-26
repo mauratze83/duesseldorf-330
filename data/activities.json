@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T11:32:16+00:00",
+ "updated_at": "2026-12-26T23:05:24+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -168,6 +168,13 @@
    "start_local": "2026-12-24T11:30:48",
    "distance_m": 9603,
    "moving_time_s": 3177
+  },
+  {
+   "id": "i227981167",
+   "name": "Long Run",
+   "start_local": "2026-12-26T11:18:43",
+   "distance_m": 18021,
+   "moving_time_s": 6022
   }
  ]
 }
