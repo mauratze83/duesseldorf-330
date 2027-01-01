@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T23:05:24+00:00",
+ "updated_at": "2027-01-01T00:57:35+00:00",
  "activities": [
   {
    "id": "i202656118",
@@ -175,6 +175,13 @@
    "start_local": "2026-12-26T11:18:43",
    "distance_m": 18021,
    "moving_time_s": 6022
+  },
+  {
+   "id": "i230423551",
+   "name": "Last one, before 2027 year of escalation will start",
+   "start_local": "2026-12-31T13:45:26",
+   "distance_m": 8648,
+   "moving_time_s": 2904
   }
  ]
 }
